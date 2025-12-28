@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1246787268732624473
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1246787268732624453}
+  - component: {fileID: 1246787268732624450}
+  m_Layer: 0
+  m_Name: AntEaterAlg
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1246787268732624453
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1246787268732624473}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1246787268732624450
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1246787268732624473}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1181a44d705e3e74390831f61948b9ef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tilemap: {fileID: 0}
+  tiles:
+  - {fileID: 11400000, guid: 6ef162a7f2b8c29438ec0e47d1e6636f, type: 2}
+  - {fileID: 11400000, guid: 16201a3b9a75b5c44ae7f8e8976f8e03, type: 2}
+  - {fileID: 11400000, guid: c5d90f3589b5b95499e2354692e338b1, type: 2}
+  - {fileID: 11400000, guid: e3709d05984c3074da84801df4c27d86, type: 2}
+  - {fileID: 11400000, guid: 26b9dde183a6a554cae780dbd3c3d209, type: 2}
+  - {fileID: 11400000, guid: 7e1f48a3b23353e4b9f9dc5548c763ab, type: 2}
+  - {fileID: 11400000, guid: ed267c0d30301b447bad0923b35bada7, type: 2}
+  - {fileID: 11400000, guid: 2df4f235f81207841999c5d158ea14eb, type: 2}
+  - {fileID: 11400000, guid: 1f49da0e6763cfe42a39715513a3fd28, type: 2}
+  gridSize: {x: 60, y: 60}
+  cellSize: 1
+  previousStartPos: {x: 0, y: 0, z: 0}
+  startPos: {x: 0, y: 0, z: 0}
+  newPos: {x: 0, y: 0, z: 0}
+  minY: 0
+  minX: 0
+  maxY: 0
+  maxX: 0
+  percentageAgainstBackTracking: 1000
+  modulator: 0
+  bias: 0
+  spawnPrefab: {fileID: 0}
+  player: {fileID: 0}
+  playerSpawnPos: {x: 0, y: 0, z: 0}
+  TMcollider: {fileID: 0}
+  spawnEffect: {fileID: 0}
+  magePrefab: {fileID: 0}
+  skellyHandsPrefab: {fileID: 0}
+  eyeballSpawnerPrefab: {fileID: 0}
+  yellowPotionSpawnerPrefab: {fileID: 0}
+  bluePotionSpawnerPrefab: {fileID: 0}
+  spiderGuys: {fileID: 0}
+  spiderWebGuidePrefab: {fileID: 0}
+  tilesOnField: []
+  topSpaces: []
+  direction: {fileID: 0}
+  topLeft: []
+  topMid: []
+  topRight: []
+  midLeft: []
+  midRight: []
+  botLeft: []
+  botMid: []
+  botRight: []
+  levelEndingPrefab: {fileID: 0}
